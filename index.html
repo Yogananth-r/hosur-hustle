@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#173d32">
+  <title>Hosur Hustle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">A LITTLE TOWN ADVENTURE</div>
+        <h1>HOSUR <span>HUSTLE</span></h1>
+      </div>
+      <div class="level-tag">LEVEL 01 <b>🌹 ROSE RUN</b></div>
+    </header>
+
+    <section class="game-card">
+      <div class="hud">
+        <div class="hud-block"><small>MISSION</small><strong id="mission">Collect 5 roses</strong></div>
+        <div class="hud-block"><small>ROSES</small><strong id="roseCount">🌹 0 / 5</strong></div>
+        <div class="hud-block"><small>SCORE</small><strong id="score">0000</strong></div>
+        <div class="hud-block time-block"><small>DAYLIGHT</small><strong id="daylight">☀️ 100%</strong></div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="game" width="960" height="600" aria-label="Hosur Hustle game area"></canvas>
+        <div id="toast" class="toast">Collect 5 roses and reach the flower market!</div>
+        <div id="startScreen" class="overlay">
+          <div class="overlay-panel">
+            <div class="big-rose">🌹</div>
+            <p class="eyebrow">WELCOME TO HOSUR</p>
+            <h2>Rose Run</h2>
+            <p>Pick up five roses, dodge town traffic and deliver them to the flower market before sunset.</p>
+            <button id="startBtn">START CYCLING →</button>
+            <small>Move with WASD / arrow keys. On mobile, use the D-pad.</small>
+          </div>
+        </div>
+        <div id="endScreen" class="overlay hidden">
+          <div class="overlay-panel">
+            <div class="big-rose" id="endEmoji">🏆</div>
+            <p class="eyebrow" id="endEyebrow">MISSION COMPLETE</p>
+            <h2 id="endTitle">Well done, Hosur hero!</h2>
+            <p id="endText">The flowers have reached the market.</p>
+            <p class="final-score">SCORE <strong id="finalScore">0000</strong></p>
+            <button id="againBtn">PLAY AGAIN ↻</button>
+          </div>
+        </div>
+      </div>
+      <div class="bottom-bar">
+        <div><span class="live-dot"></span> <span id="location">Starting point · Hosur Town</span></div>
+        <div class="legend"><span>🌹 Collect</span><span>🚗 Avoid traffic</span><span>🏁 Deliver</span></div>
+      </div>
+    </section>
+
+    <section class="below">
+      <div class="mission-card">
+        <span class="mission-icon">📦</span>
+        <div><b>Your mission</b><p id="missionDetail">Find 5 roses along the route, then ride to the Flower Market.</p></div>
+      </div>
+      <div class="controls-card">
+        <div class="control-copy"><b>Controls</b><small>Keyboard or touch</small></div>
+        <div class="dpad" aria-label="Touch controls">
+          <button class="up" data-dir="up" aria-label="Move up">▲</button>
+          <button class="left" data-dir="left" aria-label="Move left">◀</button>
+          <button class="down" data-dir="down" aria-label="Move down">▼</button>
+          <button class="right" data-dir="right" aria-label="Move right">▶</button>
+        </div>
+      </div>
+    </section>
+    <footer>MADE WITH ❤️ FOR HOSUR, TAMIL NADU <span>·</span> LEVEL 1 Rose Run</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
