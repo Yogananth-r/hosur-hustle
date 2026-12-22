@@ -26,11 +26,21 @@
       </div>
       <div class="canvas-wrap">
         <canvas id="game" width="960" height="600" aria-label="Hosur Hustle game area"></canvas>
-        <div class="dpad mobile-dpad" aria-label="Touch controls">
-          <button class="up" data-dir="up" aria-label="Move up">▲</button>
-          <button class="left" data-dir="left" aria-label="Move left">◀</button>
-          <button class="down" data-dir="down" aria-label="Move down">▼</button>
-          <button class="right" data-dir="right" aria-label="Move right">▶</button>
+        <div id="guide" class="guide"><span id="arrow" class="arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 21 20 12 15.5 3 20Z"/></svg></span><b id="guideText"></b></div>
+        <canvas id="minimap" class="minimap" width="220" height="220" aria-label="Mini map"></canvas>
+        <div class="tools">
+          <button id="muteBtn" type="button" aria-label="Sound on or off">🔊</button>
+          <button id="bellBtn" type="button" aria-label="Ring bicycle bell">🔔</button>
+        </div>
+        <div class="mobile-controls" aria-label="Touch controls">
+          <div class="pad pad-steer">
+            <button data-dir="left" aria-label="Steer left">◀</button>
+            <button data-dir="right" aria-label="Steer right">▶</button>
+          </div>
+          <div class="pad pad-pedal">
+            <button data-dir="up" aria-label="Pedal">▲<small>PEDAL</small></button>
+            <button data-dir="down" aria-label="Brake">▼<small>BRAKE</small></button>
+          </div>
         </div>
         <div id="toast" class="toast">Collect 5 roses and reach the flower market!</div>
         <div id="startScreen" class="overlay">
@@ -38,9 +48,9 @@
             <div class="big-rose">🌹</div>
             <p class="eyebrow">WELCOME TO HOSUR</p>
             <h2>Rose Run</h2>
-            <p>Pick up five roses, dodge town traffic and deliver them to the flower market before sunset.</p>
+            <p>Hop on your cycle, collect roses from five gardens around town, dodge the autos and buses, and deliver them to the flower market before sunset.</p>
             <button id="startBtn">START CYCLING →</button>
-            <small>Move with WASD / arrow keys. On mobile, use the D-pad.</small>
+            <small>W / ↑ pedal · S / ↓ brake · A D / ← → steer · Space bell · M sound. On mobile, use the on-screen buttons.</small>
           </div>
         </div>
         <div id="endScreen" class="overlay hidden">
@@ -56,7 +66,7 @@
       </div>
       <div class="bottom-bar">
         <div><span class="live-dot"></span> <span id="location">Starting point · Hosur Town</span></div>
-        <div class="legend"><span>🌹 Collect</span><span>🚗 Avoid traffic</span><span>🏁 Deliver</span></div>
+        <div class="legend"><span>🌹 Collect</span><span>🛺 Avoid traffic</span><span>🏁 Deliver</span></div>
       </div>
     </section>
 
@@ -72,6 +82,7 @@
     </section>
     <footer>MADE WITH ❤️ FOR HOSUR, TAMIL NADU <span>·</span> LEVEL 1</footer>
   </main>
+  <script src="vendor/three.min.js"></script>
   <script src="game.js"></script>
 </body>
 </html>

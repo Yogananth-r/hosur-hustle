@@ -1,6 +1,6 @@
 # 🌹 Hosur Hustle – The Little Town Adventure
 
-A fun, browser-based 2D pixel-art game inspired by **Hosur, Tamil Nadu**.
+A fun, browser-based first-person 3D cycling game inspired by **Hosur, Tamil Nadu**.
 
 Explore Hosur, ride your bicycle, collect items, avoid traffic and complete exciting missions inspired by local landmarks.
 
@@ -10,9 +10,10 @@ Your mission is to collect five roses and deliver them to the Flower Market befo
 
 ### Features
 
-- 🚴 Bicycle movement using keyboard controls.
+- 🚴 First-person ride with handlebar, hands, spinning front wheel and rose basket.
+- 🧭 Guide arrow and mini map to the next rose garden.
 - 🌹 Collect five roses to complete the mission.
-- 🚗 Dodge moving traffic.
+- 🛺 Dodge autos, buses and cars (left-hand traffic).
 - 🏙️ Explore Hosur-inspired locations.
 - 🛕 Chandira Choodeswarar Temple.
 - 🚌 Hosur Bus Stand.
@@ -21,18 +22,21 @@ Your mission is to collect five roses and deliver them to the Flower Market befo
 - ☀️ Sunset countdown challenge.
 - 🏆 Score tracking and personal best using localStorage.
 - 📱 Mobile-friendly touch controls.
-- 🎨 Canvas-based 2D graphics.
+- 🎨 Low-poly 3D graphics with Three.js.
+- 🔔 Bicycle bell and sound effects.
 
 ## 🕹️ Controls
 
 | Key | Action |
 |---|---|
-| ↑ / W | Move up |
-| ↓ / S | Move down |
-| ← / A | Move left |
-| → / D | Move right |
+| ↑ / W | Pedal |
+| ↓ / S | Brake / reverse |
+| ← / A | Steer left |
+| → / D | Steer right |
+| Space / B | Ring the bell |
+| M | Sound on / off |
 
-Mobile users can use the on-screen directional controls.
+Mobile users get steering buttons on the left and pedal / brake on the right.
 
 ## 🗺️ Future Levels
 
