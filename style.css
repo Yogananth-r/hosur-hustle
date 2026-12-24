@@ -135,3 +135,97 @@ footer span{padding:0 5px}
   .overlay-panel{max-height:100%;overflow:auto;padding:8px 16px}
   .big-rose{display:none}
 }
+
+/* ───────── Level 2, menus and progression ───────── */
+.top-actions{display:flex;align-items:center;gap:8px}
+.menu-btn{border:1px solid #dfe6d9;background:#fff;color:#17372e;border-radius:13px;padding:11px 14px;font-size:12px}
+.notice{position:absolute;z-index:3;left:10px;bottom:10px;width:min(290px,62%);background:#fffdf5f2;border:2px solid #244f3b;border-radius:12px;padding:9px 12px;opacity:0;transform:translateY(12px);transition:.35s;pointer-events:none}
+.notice.show{opacity:1;transform:none}
+.notice small{display:block;font-size:10px;font-weight:900;color:#d47d37}
+.notice b{display:block;font-size:14px}
+.notice span{font-size:11px;color:#2e7655}
+.notice p{margin:3px 0 0;font-size:11px;line-height:1.4;color:#56695f}
+.map-credit{position:absolute;z-index:2;right:6px;bottom:4px;max-width:60%;text-align:right;font-size:9px;line-height:1.25;color:#fff;background:#0006;border-radius:4px;padding:2px 5px;pointer-events:none}
+.start-best{font-weight:900;color:#2e7655!important;margin:2px 0!important}
+.end-stats{display:grid;grid-template-columns:auto auto;justify-content:center;gap:2px 14px;margin:8px 0;font-size:12px;text-align:left}
+.end-stats dt{color:#829087;font-weight:800}
+.end-stats dd{margin:0;font-weight:900}
+#endScreen .overlay-panel{max-height:100%;overflow:auto;padding-top:12px;padding-bottom:12px}
+#endScreen .overlay-panel button{margin:4px 4px 6px}
+
+.menu{position:fixed;inset:0;z-index:50;overflow:auto;display:flex;padding:18px 12px;background:linear-gradient(#bfe0ee,#f4e6c4 55%,#a9c98a)}
+.panel{margin:auto;width:min(460px,100%);text-align:center;background:#fffdf5;border:3px solid #244f3b;border-radius:20px;padding:24px;box-shadow:7px 7px 0 #183b2c;animation:rise .35s ease-out;position:relative}
+.panel-levels,.panel-landmarks{width:min(880px,100%)}
+.panel h2{font:900 26px/1.15 'Space Grotesk',sans-serif;margin:6px 0 8px;overflow-wrap:anywhere}
+.panel p{font-size:13px;line-height:1.5;color:#56695f;margin:6px 0 12px}
+.panel .note{font-size:11px;color:#829087}
+.hero{font-size:54px;line-height:1.1}
+.pop{animation:pop .7s ease-out}
+.unlock{font-weight:900;font-size:15px!important;color:#c96f22!important}
+.panel button{border:0;border-radius:10px;padding:12px 18px;margin:5px;font-size:13px}
+.panel button:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.primary{background:#e98c3c;color:#fff;box-shadow:0 4px 0 #b76527}
+.secondary{background:#e6efe0;color:#244c38;box-shadow:0 3px 0 #c3d3ba}
+.danger{background:#fbe3df;color:#a82a20;box-shadow:0 3px 0 #e5b9b2}
+.panel button.link{background:none;color:#2e7655;text-decoration:underline}
+.name-form{display:flex;flex-direction:column;align-items:stretch;gap:4px;margin-top:8px}
+.name-form label{font-weight:900;font-size:13px}
+.panel input,.panel select{font:800 16px Nunito,sans-serif;padding:10px 12px;border:2px solid #c3d3ba;border-radius:10px;background:#fff;color:#17372e}
+.name-form input{width:100%;margin:6px 0;text-align:center}
+.setting{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:8px 0;font-weight:900;font-size:13px;text-align:left}
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:14px 0}
+.card{grid-column:span 3;display:flex;flex-direction:column;align-items:center;background:#fff;border:2px solid #dce5d9;border-radius:14px;padding:14px;transition:transform .2s,box-shadow .2s}
+.card:not(.soon):not(.locked):hover{transform:translateY(-3px);box-shadow:0 8px 18px #294a3222}
+.card.done{border-color:#54a66e}
+.card.locked{background:#f1f2ec}
+.card-icon{font-size:36px}
+.card small{font-size:9px;letter-spacing:2px;font-weight:900;color:#789083}
+.card h3{font:900 18px 'Space Grotesk',sans-serif;margin:3px 0}
+.card p{font-size:12px;margin:3px 0 8px;flex:1}
+.badge{font-size:10px;font-weight:900;background:#e6efe0;border-radius:20px;padding:3px 10px}
+.done .badge{background:#54a66e;color:#fff}
+.record{font-size:11px;font-weight:800;color:#65786e;margin:7px 0 2px}
+.card.soon{grid-column:span 2;opacity:.65;border-style:dashed}
+.card.soon h3{font-size:13px}
+.progress{height:8px;background:#e6efe0;border-radius:8px;overflow:hidden}
+.progress i{display:block;height:100%;background:#54a66e;transition:width .6s}
+.town-map{width:100%;max-width:640px;border-radius:12px;border:2px solid #c3d3ba}
+.landmarks{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;text-align:left}
+.landmarks li{background:#fff;border:1px solid #dce5d9;border-radius:10px;padding:10px;font-size:12px;line-height:1.45}
+.landmarks li b,.landmarks li span{display:block}
+.landmarks .tamil{color:#2e7655}
+.landmarks .unknown{opacity:.55}
+.confetti{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+.confetti i{position:absolute;top:-16px;width:9px;height:14px;animation:fall linear 2 both}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+@keyframes pop{0%{transform:scale(.2)}60%{transform:scale(1.35)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.panel,.pop{animation:none}.confetti{display:none}}
+@media(max-width:650px){
+  .menu{padding:10px 8px}
+  .panel{padding:16px 14px}
+  .card,.card.soon{grid-column:span 6}
+  .card.soon{flex-direction:row;gap:10px;justify-content:space-between;padding:8px 12px}
+  .card.soon .card-icon{font-size:22px}
+  .menu-btn{padding:8px 10px}.menu-btn span{display:none}
+  .top-actions{gap:5px}
+  .notice{top:128px;bottom:auto;width:min(250px,72%)}
+  .map-credit{left:4px;right:4px;max-width:none;bottom:auto;top:auto;bottom:0;text-align:center;font-size:8px}
+}
+@media (orientation:landscape) and (max-height:500px) and (pointer:coarse){
+  .canvas-wrap .tools::after{content:none}
+  .game-card .hud{position:relative;padding-right:46px}
+  .topbar{display:flex!important;position:absolute;right:8px;top:7px;z-index:5;height:auto;margin:0}
+  .topbar>div:first-child,.level-tag{display:none}
+  .menu-btn span{display:none}
+}
+
+/* keep the landmark card clear of the touch buttons, mini map and tool buttons */
+@media (max-width:650px){ .notice{top:174px;bottom:auto;left:8px;width:min(250px,72%)} }
+@media (orientation:landscape) and (max-height:500px) and (pointer:coarse){
+  .notice{top:52px;bottom:auto;left:8px;width:200px;padding:6px 10px}
+  .notice p{display:none}
+}
+
+/* tablets: the landmark card must not sit under the steering buttons */
+@media (pointer:coarse) and (min-width:651px) and (min-height:501px){ .notice{top:96px;bottom:auto} }

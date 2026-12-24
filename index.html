@@ -14,15 +14,15 @@
         <div class="eyebrow">A LITTLE TOWN ADVENTURE</div>
         <h1>HOSUR <span>HUSTLE</span></h1>
       </div>
-      <div class="level-tag">LEVEL 01 <b>🌹 ROSE RUN</b></div>
+      <div class="top-actions"><button id="levelsBtn" type="button" class="menu-btn" aria-label="Levels and settings">☰ <span>Levels</span></button><div class="level-tag">LEVEL 01 <b>🌹 ROSE RUN</b></div></div>
     </header>
 
     <section class="game-card">
       <div class="hud">
         <div class="hud-block"><small>MISSION</small><strong id="mission">Collect 5 roses</strong></div>
-        <div class="hud-block"><small>ROSES</small><strong id="roseCount">🌹 0 / 5</strong></div>
+        <div class="hud-block"><small id="itemLabel">ROSES</small><strong id="roseCount">🌹 0 / 5</strong></div>
         <div class="hud-block"><small>SCORE</small><strong id="score">0000</strong></div>
-        <div class="hud-block time-block"><small>DAYLIGHT</small><strong id="daylight">☀️ 100%</strong></div>
+        <div class="hud-block time-block"><small id="timeLabel">DAYLIGHT</small><strong id="daylight">☀️ 100%</strong></div>
       </div>
       <div class="canvas-wrap">
         <canvas id="game" width="960" height="600" aria-label="Hosur Hustle game area"></canvas>
@@ -42,14 +42,17 @@
             <button data-dir="down" aria-label="Brake">▼<small>BRAKE</small></button>
           </div>
         </div>
+        <div id="notice" class="notice" role="status"><small id="noticeHead"></small><b id="noticeName"></b><span id="noticeTamil"></span><p id="noticeInfo"></p></div>
+        <div id="mapCredit" class="map-credit hidden"></div>
         <div id="toast" class="toast">Collect 5 roses and reach the flower market!</div>
         <div id="startScreen" class="overlay">
           <div class="overlay-panel">
-            <div class="big-rose">🌹</div>
-            <p class="eyebrow">WELCOME TO HOSUR</p>
-            <h2>Rose Run</h2>
-            <p>Hop on your cycle, collect roses from five gardens around town, dodge the autos and buses, and deliver them to the flower market before sunset.</p>
+            <div class="big-rose" id="startEmoji">🌹</div>
+            <p class="eyebrow" id="startEyebrow">WELCOME TO HOSUR</p>
+            <h2 id="startTitle">Rose Run</h2>
+            <p id="startText">Hop on your cycle, collect roses from five gardens around town, dodge the autos and buses, and deliver them to the flower market before sunset.</p>
             <button id="startBtn">START CYCLING →</button>
+            <p id="startBest" class="start-best"></p>
             <small>W / ↑ pedal · S / ↓ brake · A D / ← → steer · Space bell · M sound. On mobile, use the on-screen buttons.</small>
           </div>
         </div>
@@ -59,14 +62,15 @@
             <p class="eyebrow" id="endEyebrow">MISSION COMPLETE</p>
             <h2 id="endTitle">Well done, Hosur hero!</h2>
             <p id="endText">The flowers have reached the market.</p>
-            <p class="final-score">SCORE <strong id="finalScore">0000</strong></p>
+            <dl id="endStats" class="end-stats"></dl>
+            <button id="nextBtn" class="hidden">PLAY LEVEL 2 🥭</button>
             <button id="againBtn">PLAY AGAIN ↻</button>
           </div>
         </div>
       </div>
       <div class="bottom-bar">
         <div><span class="live-dot"></span> <span id="location">Starting point · Hosur Town</span></div>
-        <div class="legend"><span>🌹 Collect</span><span>🛺 Avoid traffic</span><span>🏁 Deliver</span></div>
+        <div class="legend"><span>📍 Collect</span><span>🛺 Avoid traffic</span><span>🏁 Deliver</span></div>
       </div>
     </section>
 
@@ -80,9 +84,22 @@
 
       </div>
     </section>
-    <footer>MADE WITH ❤️ FOR HOSUR, TAMIL NADU <span>·</span> LEVEL 1</footer>
+    <footer>MADE WITH ❤️ FOR HOSUR, TAMIL NADU <span>·</span> <b id="footLevel">LEVEL 01</b></footer>
   </main>
+  <div id="menu" class="menu hidden" role="dialog" aria-modal="true"></div>
   <script src="vendor/three.min.js"></script>
-  <script src="game.js"></script>
+  <script src="data/hosur-roads.js"></script>
+  <script src="data/hosur-landmarks.js"></script>
+  <script src="data/mango-mission.js"></script>
+  <script src="js/geo.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/bike.js"></script>
+  <script src="js/levels/rose-run.js"></script>
+  <script src="js/levels/mango-world.js"></script>
+  <script src="js/levels/mango-mission.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
